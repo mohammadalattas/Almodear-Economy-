@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --almodear-bg: #ffffff;
+    --almodear-surface: #fbf8ef;
+    --almodear-text: #111111;
+    --almodear-muted: #5a554c;
+    --almodear-border: #e5decb;
+    --almodear-gold-surface: #f7f2e3;
+    --almodear-gold-surface-muted: #fbf8ef;
+    --almodear-gold-surface-hover: #efe7cf;
+    --almodear-gold-border: #d8c38a;
+    --almodear-gold-border-muted: #e4d5ab;
+    --almodear-gold-accent: #c59b38;
+    --almodear-gold-accent-strong: #a77f22;
+    --almodear-gold-text: #1a1610;
+    --almodear-gold-muted: #5a4e36;
+  }
+
+  .dark {
+    --almodear-bg: #18191c;
+    --almodear-surface: #222429;
+    --almodear-text: #f6f6f7;
+    --almodear-muted: #c8bfa8;
+    --almodear-border: #3a3d45;
+    --almodear-gold-surface: #24262c;
+    --almodear-gold-surface-muted: #1e2025;
+    --almodear-gold-surface-hover: #2f323a;
+    --almodear-gold-border: #5e4d26;
+    --almodear-gold-border-muted: #463a1e;
+    --almodear-gold-text: #f6f6f7;
+    --almodear-gold-muted: #c8bfa8;
+    color-scheme: dark;
+  }
+
+  html, body {
+    background-color: var(--almodear-bg);
+    color: var(--almodear-text);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    top: 0 !important;
+  }
+}
+
+.font-almodear {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Containers: Light in White theme, Dark in Dark theme */
+.gold-container {
+  background-color: var(--almodear-gold-surface);
+  border: 1px solid var(--almodear-gold-border);
+  color: var(--almodear-gold-text);
+}
+
+.gold-container-muted {
+  background-color: var(--almodear-gold-surface-muted);
+  border: 1px solid var(--almodear-gold-border-muted);
+  color: var(--almodear-gold-text);
+}
+
+/* Buttons stand out clearly in both White and Dark themes */
+.gold-accent-btn {
+  background-color: #c59b38;
+  color: #1a1610;
+  border: 1px solid #a77f22;
+}
+
+.gold-accent-btn:hover {
+  background-color: #d4aa46;
+}
+
+/* Secondary buttons on light & dark surfaces */
+button.bg-white,
+button.bg-\[\#f7f2e3\],
+button.bg-\[\#fbf8ef\] {
+  background-color: #f3ead0;
+  color: #1a1610;
+  border-color: #c59b38;
+}
+
+button.bg-white:hover,
+button.bg-\[\#f7f2e3\]:hover,
+button.bg-\[\#fbf8ef\]:hover {
+  background-color: #eadbb3;
+}
+
+/* =========================================================
+   DARK THEME: Everything dark EXCEPT text (light) & buttons
+   ========================================================= */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #16171a !important;
+  color: #f6f6f7 !important;
+  border-color: #5e4d26 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #8f8a7d !important;
+}
+
+.dark .bg-white:not(button):not(.gold-accent-btn),
+.dark .bg-white\/95:not(button),
+.dark .bg-white\/90:not(button),
+.dark .bg-white\/85:not(button),
+.dark .bg-white\/80:not(button),
+.dark .bg-white\/70:not(button),
+.dark .bg-\[\#fbf8ef\]:not(button),
+.dark .bg-\[\#f7f2e3\]:not(button),
+.dark .bg-\[\#efe7cf\]:not(button),
+.dark .bg-\[\#f6f6f7\]:not(button) {
+  background-color: #1b1d22 !important;
+}
+
+/* Dark theme text readability */
+.dark .text-\[\#1a1610\]:not(.gold-accent-btn):not(.gold-accent-btn *),
+.dark .text-\[\#111111\]:not(.gold-accent-btn):not(.gold-accent-btn *) {
+  color: #f6f6f7 !important;
+}
+
+.dark .text-\[\#3b3322\]:not(.gold-accent-btn),
+.dark .text-\[\#4b4231\]:not(.gold-accent-btn),
+.dark .text-\[\#4b473f\],
+.dark .text-\[\#444\] {
+  color: #dfd9cb !important;
+}
+
+.dark .text-\[\#5a4e36\],
+.dark .text-\[\#6e5c31\],
+.dark .text-\[\#6e6552\],
+.dark .text-\[\#7a6d52\],
+.dark .text-\[\#7e7257\],
+.dark .text-\[\#8a7d60\],
+.dark .text-\[\#555\] {
+  color: #bdb49f !important;
+}
+
+.dark .text-\[\#8a681c\],
+.dark .text-\[\#9e7b2f\] {
+  color: #e5c158 !important;
+}
+
+.dark .border-\[\#d8c38a\],
+.dark .border-\[\#e4d5ab\],
+.dark .border-\[\#efe7cf\],
+.dark .border-\[\#e5decb\] {
+  border-color: #4f4222 !important;
+}
+
+.dark .divide-\[\#efe7cf\] > :not(:last-child) {
+  border-color: #3a3425 !important;
+}
+
+/* Dark theme semantic pills & alerts */
+.dark .bg-\[\#ecfdf5\] {
+  background-color: #132c20 !important;
+  border-color: #265c42 !important;
+}
+
+.dark .bg-\[\#fef2f2\],
+.dark .bg-\[\#fee2e2\] {
+  background-color: #2d1618 !important;
+  border-color: #6b252b !important;
+}
+
+.dark .bg-\[\#eff6ff\] {
+  background-color: #16243a !important;
+  border-color: #294670 !important;
+}
+
+.dark .text-\[\#166534\],
+.dark .text-\[\#065f46\] {
+  color: #86efac !important;
+}
+
+.dark .text-\[\#991b1b\],
+.dark .text-\[\#b91c1c\],
+.dark .text-\[\#7c2d12\] {
+  color: #fca5a5 !important;
+}
+
+.dark .text-\[\#1e40af\] {
+  color: #93c5fd !important;
+}
+
+/* Dark theme buttons stay visibly distinct (not flat dark) */
+.dark button.bg-white,
+.dark button.bg-\[\#f7f2e3\],
+.dark button.bg-\[\#fbf8ef\] {
+  background-color: #3b321e !important;
+  color: #f8edd2 !important;
+  border-color: #b4892c !important;
+}
+
+.dark button.bg-white:hover,
+.dark button.bg-\[\#f7f2e3\]:hover,
+.dark button.bg-\[\#fbf8ef\]:hover {
+  background-color: #4d4026 !important;
+}
+
+.dark .hover\:bg-\[\#efe7cf\]:hover,
+.dark .hover\:bg-\[\#fbf8ef\]:hover,
+.dark .hover\:bg-\[\#f7f2e3\]:hover,
+.dark .hover\:bg-white\/70:hover {
+  background-color: #31343d !important;
+}
+
+.dark .hover\:bg-\[\#fef2f2\]:hover,
+.dark .hover\:bg-\[\#fee2e2\]:hover {
+  background-color: #3e1d20 !important;
+}
+
+/* Dark theme Google Maps InfoWindow surface & close icon */
+.dark .gm-style .gm-style-iw-c,
+.dark .gm-style .gm-style-iw-tc::after {
+  background-color: #24262c !important;
+  color: #f6f6f7 !important;
+}
+
+.dark .gm-style .gm-style-iw-chr button span {
+  filter: invert(1) brightness(1.6);
+}
+
+/* Hide Google Translate top banner bar cleanly */
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf {
+  display: none !important;
+}
+
+body {
+  top: 0px !important;
+  position: static !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}

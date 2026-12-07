@@ -1,0 +1,20 @@
+# Dependencies & build outputs
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment & local secret configs (never commit to public GitHub)
+.env
+.env.*
+!.env.example
+firebase-applet-config.json
+firebase_applet_config.xml
+.gmp_cache/
+.firebase/
+
+# Logs & OS metadata
+*.log
+firebase-debug*.log
+firestore-debug.log
+.DS_Store

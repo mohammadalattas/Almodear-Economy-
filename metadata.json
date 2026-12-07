@@ -1,0 +1,6 @@
+{
+  "name": "Almodear - Network Economy",
+  "description": "A time-based mutual service, product, and job network economy mapped by district, city, country, and global scope with live accountability, witness governance, delegation, and Almodear API orchestration.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
